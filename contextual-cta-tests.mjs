@@ -76,7 +76,9 @@ await test("promoção de chopp usa Reservar mesa + Como chegar + opt-in (v2.10.
   assert(p.cta_1_label === "Reservar mesa", p.cta_1_label);
   assert(p.cta_2_label === "Como chegar" && p.cta_2_url === MAPS, p.cta_2_label);
   assert(p.cta_3_type === "whatsapp_optin", p.cta_3_type);
-  assert(String(p.reply).includes("R$ 3,99"), p.reply);
+  assert(String(p.reply).includes("sem oferta de chopp"), p.reply);
+  assert(String(p.reply).includes("R$ 9,90"), p.reply);
+  assert(!String(p.reply).includes("R$ 3,99"), p.reply);
   assert(!String(p.reply).includes(MAPS), p.reply);
 });
 
@@ -85,7 +87,7 @@ await test("promoção genérica reúne ofertas e não força um CTA único", as
   assert(p.intent === "promocoes_ativas", p.intent);
   assert(p.cta_count === 0, JSON.stringify(p.ctas));
   assert(String(p.reply).includes("Burger em Dobro"), p.reply);
-  assert(String(p.reply).includes("Promoção de Chopp"), p.reply);
+  assert(String(p.reply).includes("Sobre o chopp"), p.reply);
 });
 
 await test("delivery usa Pedido direto + iFood (sem 99Food) e não expõe URLs no texto", async () => {
