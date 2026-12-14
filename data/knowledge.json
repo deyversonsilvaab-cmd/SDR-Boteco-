@@ -2003,21 +2003,10 @@
       "regra": "Não inventar promoções ou preços não cadastrados."
     },
     "promocao_chopp": {
-      "nome": "Promoção de Chopp",
-      "descricao": "Todos os dias, chopp a partir de R$ 9,90. Aos sábados e domingos, das 16h às 20h, a caneca de 340 ml de Chopp Ashby e/ou Chopp Brahma sai por R$ 3,99 a caneca.",
+      "nome": "Chopp",
+      "descricao": "No momento estamos sem oferta de chopp, mas em breve voltamos com novidades. O chopp segue gelado no Boteco, a partir de R$ 9,90.",
+      "oferta_ativa": false,
       "preco_base_diario": "a partir de R$ 9,90",
-      "dias_promocionais": [
-        "sábado",
-        "domingo"
-      ],
-      "horario_promocional": "das 16h às 20h",
-      "volume": "340 ml",
-      "itens": [
-        "Chopp Ashby",
-        "Chopp Brahma"
-      ],
-      "preco_promocional": "R$ 3,99",
-      "aviso": "consultar disponibilidade no local",
       "aliases": [
         "chopp",
         "chope",
@@ -2032,7 +2021,7 @@
         "ashby",
         "brahma"
       ],
-      "regra": "Não afirmar que a promoção está ativa agora. Apenas informar a janela cadastrada e sempre orientar a consultar disponibilidade no local. Não prometer estoque."
+      "regra": "Não há oferta de chopp no momento. Não informar promoção, dia, horário ou preço promocional de chopp. Dizer que em breve voltamos com novidades, destacar o chopp a partir de R$ 9,90 e convidar para brindar no Boteco e conhecer as porções e pratos."
     }
   },
   "respostas_base": {
@@ -2051,7 +2040,7 @@
     "fallback": "Quero te passar a informação certa. Posso procurar pelo nome do item, mesmo com erro de digitação, ou pela categoria. Cardápio digital atualizado: https://botequimpatiolimeira.saipos.com/home?utm_id=97757_v0_s00_e0_tv0. Se ainda precisar confirmar algo com a equipe: https://wa.me/5519997858351",
     "vaga": "Para oportunidades de trabalho no Sr. Boteco, envie seu currículo diretamente para o RH do restaurante pelo WhatsApp:\n\n📲 https://wa.me/5517996022567\n\nEla fará a análise do seu perfil e entrará em contato caso surja uma oportunidade compatível com sua experiência.\n\nAgradecemos o seu interesse em fazer parte da equipe do Sr. Boteco!",
     "handoff_humano": "Vou chamar alguém da equipe pra continuar seu atendimento por aqui.",
-    "promocao_chopp": "Nossa promoção de chopp funciona assim:\n• Todos os dias: chopp a partir de R$ 9,90.\n• Sábado e domingo, das 16h às 20h: caneca de 340 ml de Chopp Ashby e/ou Chopp Brahma por R$ 3,99 a caneca.\nConsultar disponibilidade no local.",
+    "promocao_chopp": "No momento estamos sem oferta de chopp, mas fica de olho que em breve voltamos com novidades! 🍻\n\nEnquanto isso, o chopp gelado tá te esperando aqui no Boteco, a partir de R$ 9,90 a caneca de 340 ml. Alguns destaques pra brindar com a galera:\n• Ashby — 340 ml R$ 9,90 | 630 ml R$ 16,90 | canecão 1,2 L R$ 32,90\n• Brahma — 340 ml R$ 14,90 | 630 ml R$ 26,90 | canecão 1,2 L R$ 51,90\n• Heineken — 340 ml R$ 16,90 | 630 ml R$ 29,90 | canecão 1,2 L R$ 55,90\n• Chopp de vinho — 340 ml R$ 15,90 | 630 ml R$ 25,90 | 1,2 L R$ 51,90\n\nE pra acompanhar? Nossas porções e pratos são de arrasar: Costelinha Barbecue, Isca de Frango, Batata Frita e muito mais. Bora chegar junto, brindar com a gente e matar a vontade de boteco!",
     "promocao_burger": "Toda terça-feira, a partir das 16h, tem Burger em Dobro: você paga 1 e leva 2 do mesmo burger.\nA oferta vale para os burgers cadastrados no cardápio.",
     "convite_promocao_burger": "Já conhece nossa promoção de terça-feira? Se quiser, me responde ‘sim’ que eu te explico como funciona."
   },
