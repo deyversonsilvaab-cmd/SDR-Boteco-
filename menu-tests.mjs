@@ -89,13 +89,13 @@ await test("kibe corrige para Quibe Frito e responde preço", async () => {
   assert(p.intent === "item_cardapio", p.intent);
   assert(p.topic === "porcao_quibe_frito", p.topic);
   assert(p.reply.includes("Você quis dizer Quibe Frito?"), p.reply);
-  assert(p.reply.includes("R$ 40,90"), p.reply);
+  assert(p.reply.includes("R$ 49,90"), p.reply);
 });
 
 await test("lanche retorna as 3 opções de Burguer", async () => {
   const p = await ask("qual o valor do lanche");
   assert(p.intent === "categoria_cardapio", p.intent);
-  for (const value of ["R$ 29,90","R$ 33,90","R$ 39,90"]) assert(p.reply.includes(value), p.reply);
+  for (const value of ["R$ 32,90","R$ 36,90","R$ 54,90"]) assert(p.reply.includes(value), p.reply);
 });
 
 await test("erro bruxeta encontra Brusqueta", async () => {
@@ -108,8 +108,8 @@ await test("erro bruxeta encontra Brusqueta", async () => {
 await test("termo genérico picanha lista opções sem escolher uma arbitrariamente", async () => {
   const p = await ask("qual valor da picanha");
   assert(p.intent === "opcoes_cardapio", p.intent);
-  assert(p.reply.includes("Picanha - Executivo — R$ 62,90"), p.reply);
-  assert(p.reply.includes("Tiras de Picanha — R$ 53,40"), p.reply);
+  assert(p.reply.includes("Picanha - Executivo — R$ 69,90"), p.reply);
+  assert(p.reply.includes("Tiras de Picanha — R$ 76,90"), p.reply);
 });
 
 await test("batata frita lista meia, inteira e adicional", async () => {
@@ -137,7 +137,7 @@ await test("chopp genérico e Brahma usam a promoção oficial", async () => {
   const brahma = await ask("qual valor do chopp Brahma");
   assert(brahma.intent === "promocao_chopp", brahma.intent);
   assert(brahma.reply.toLowerCase().includes("brahma"), brahma.reply);
-  assert(brahma.reply.includes("R$ 14,90"), brahma.reply);
+  assert(brahma.reply.includes("R$ 16,90"), brahma.reply);
   assert(!brahma.reply.includes("R$ 3,99"), brahma.reply);
 });
 
@@ -145,7 +145,7 @@ await test("Executivos retornam lista completa e Instagram divide sem perder con
   const p = await ask("quais os executivos");
   assert(p.intent === "categoria_cardapio", p.intent);
   assert(p.reply.includes("Contrafilé — R$ 43,90"), p.reply);
-  assert(p.reply.includes("Picanha - Executivo — R$ 62,90"), p.reply);
+  assert(p.reply.includes("Picanha - Executivo — R$ 69,90"), p.reply);
   assert(Array.isArray(p.messages) && p.messages.length >= 1 && p.messages.length <= 3, `messages=${p.messages?.length}`);
 });
 
