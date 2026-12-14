@@ -62,7 +62,7 @@ await test("Bisteca é reconhecida como Prato do Dia e responde preço/horário"
   const p = await ask("qual o valor da bisteca?");
   assert(p.intent === "item_cardapio", p.intent);
   assert(p.topic === "almoco_bisteca", p.topic);
-  assert(p.reply.includes("R$ 19,90"), p.reply);
+  assert(p.reply.includes("R$ 24,90"), p.reply);
   assert(p.reply.includes("Bisteca suína"), p.reply);
   assert(p.reply.includes("segunda a sexta-feira"), p.reply);
   assert(p.reply.includes("11h às 15h"), p.reply);
@@ -131,13 +131,14 @@ await test("chopp genérico e Brahma usam a promoção oficial", async () => {
   const group = await ask("qual valor do chopp");
   assert(group.intent === "promocao_chopp", group.intent);
   assert(group.reply.includes("R$ 9,90"), group.reply);
-  assert(group.reply.includes("R$ 3,99"), group.reply);
-  assert(group.reply.toLowerCase().includes("consultar disponibilidade no local"), group.reply);
+  assert(group.reply.includes("Heineken"), group.reply);
+  assert(!group.reply.includes("R$ 3,99"), group.reply);
 
   const brahma = await ask("qual valor do chopp Brahma");
   assert(brahma.intent === "promocao_chopp", brahma.intent);
   assert(brahma.reply.toLowerCase().includes("brahma"), brahma.reply);
-  assert(brahma.reply.includes("R$ 3,99"), brahma.reply);
+  assert(brahma.reply.includes("R$ 14,90"), brahma.reply);
+  assert(!brahma.reply.includes("R$ 3,99"), brahma.reply);
 });
 
 await test("Executivos retornam lista completa e Instagram divide sem perder conteúdo", async () => {
