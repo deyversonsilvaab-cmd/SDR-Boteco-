@@ -26,7 +26,7 @@ await test("Bisteca responde valor, composição e disponibilidade do almoço", 
   const p=await ask("Tem bisteca?");
   assert(p.intent==="item_cardapio", p.intent);
   assert(p.topic==="almoco_bisteca", p.topic);
-  assert(p.reply.includes("R$ 19,90"), p.reply);
+  assert(p.reply.includes("R$ 24,90"), p.reply);
   assert(p.reply.includes("Bisteca suína"), p.reply);
   assert(p.reply.includes("segunda a sexta-feira"), p.reply);
   assert(p.reply.includes("11h às 15h"), p.reply);
@@ -37,7 +37,7 @@ await test("Bisteca responde valor, composição e disponibilidade do almoço", 
 await test("Pergunta por almoço lista todos os Pratos do Dia e adicional de bebida", async()=>{
   const p=await ask("quais são os pratos do dia no almoço?");
   assert(p.intent==="almoco", p.intent);
-  for(const value of ["Bisteca — R$ 19,90","Bife Acebolado — R$ 27,90","Omelete de Calabresa — R$ 21,90","Prato Fitness Frango — R$ 19,90"]) assert(p.reply.includes(value), p.reply);
+  for(const value of ["Bisteca — R$ 24,90","Bife Acebolado — R$ 31,90","Omelete de Calabresa — R$ 21,90","Prato Fitness Frango — R$ 23,90"]) assert(p.reply.includes(value), p.reply);
   assert(p.reply.includes("segunda a sexta-feira"), p.reply);
   assert(p.reply.includes("11h às 15h"), p.reply);
   assert(p.reply.includes("+R$ 5,00"), p.reply);
@@ -66,7 +66,7 @@ await test("Contexto almoço escolhe preço de almoço e contexto executivo esco
 await test("Strogonoff/estrogonofe diferencia almoço e Executivo sem escolher preço arbitrário", async()=>{
   const p=await ask("quanto custa o strogonoff de frango?");
   assert(p.intent==="opcoes_cardapio", p.intent);
-  assert(p.reply.includes("R$ 21,90"), p.reply);
+  assert(p.reply.includes("R$ 23,90"), p.reply);
   assert(p.reply.includes("R$ 36,90"), p.reply);
 });
 
