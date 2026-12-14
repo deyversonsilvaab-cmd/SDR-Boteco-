@@ -454,32 +454,24 @@ function isGenericPromotionQuery(text, knowledge) {
 }
 
 function choppPromotionFacts(knowledge) {
-  const campaign = knowledge?.campanhas_ativas?.promocao_chopp || {};
   const base = knowledge?.respostas_base?.promocao_chopp;
   if (base) return base;
+  const campaign = knowledge?.campanhas_ativas?.promocao_chopp || {};
   const daily = campaign?.preco_base_diario || "a partir de R$ 9,90";
-  const window = campaign?.horario_promocional || "das 16h às 20h";
-  const volume = campaign?.volume || "340 ml";
-  const promoPrice = campaign?.preco_promocional || "R$ 3,99";
-  const items = Array.isArray(campaign?.itens) && campaign.itens.length ? campaign.itens.join(" e/ou ") : "Chopp Ashby e/ou Chopp Brahma";
-  const warning = campaign?.aviso || "consultar disponibilidade no local";
-  return `Nossa promoção de chopp funciona assim:\n• Todos os dias: chopp ${daily}.\n• Sábado e domingo, ${window}: caneca de ${volume} de ${items} por ${promoPrice} a caneca.\n${warning.charAt(0).toUpperCase()}${warning.slice(1)}.`;
+  return `No momento estamos sem oferta de chopp, mas fica de olho que em breve voltamos com novidades! 🍻\n\nEnquanto isso, o chopp gelado tá te esperando aqui no Boteco, ${daily} a caneca de 340 ml. Bora brindar com a gente e conhecer nossas porções e pratos!`;
 }
 
 function allPromotionsFacts(knowledge) {
   const chopp = knowledge?.campanhas_ativas?.promocao_chopp || {};
   const burger = knowledge?.campanhas_ativas?.hamburguer_em_dobro || {};
-  const lines = ["Temos estas ofertas cadastradas:", ""];
+  const lines = ["Temos esta oferta no momento:", ""];
 
   lines.push("🍔 Burger em Dobro");
   lines.push(`• ${burger?.dias?.length ? burger.dias.join(" e ") : "Toda terça-feira"}, ${burger?.inicio || "a partir das 16h"}: ${burger?.regra || "paga 1 e leva 2 do mesmo burger."}`);
   lines.push("");
 
-  lines.push("🍺 Promoção de Chopp");
-  lines.push(`• Todos os dias: chopp ${chopp?.preco_base_diario || "a partir de R$ 9,90"}.`);
-  lines.push(`• Sábado e domingo, ${chopp?.horario_promocional || "das 16h às 20h"}: caneca de ${chopp?.volume || "340 ml"} de Chopp Ashby e/ou Chopp Brahma por ${chopp?.preco_promocional || "R$ 3,99"}.`);
-  const warning = chopp?.aviso || "consultar disponibilidade no local";
-  lines.push(`${warning.charAt(0).toUpperCase()}${warning.slice(1)}.`);
+  lines.push("🍺 Sobre o chopp");
+  lines.push(`No momento estamos sem oferta de chopp, mas em breve voltamos com novidades. Enquanto isso, o chopp gelado segue ${chopp?.preco_base_diario || "a partir de R$ 9,90"}, pra brindar com a gente.`);
   lines.push("");
   lines.push("Se quiser, me fala qual delas você quer conhecer melhor: burger ou chopp.");
   return lines.join("\n");
@@ -504,7 +496,7 @@ function isBurgerPromoTeaserContext(context) {
 function isPromotionsListContext(context) {
   if (safeText(context?.last_intent, 80) === "promocoes_ativas") return true;
   const last = normalizeText(context?.last_bot_reply || "");
-  return last.includes("burger em dobro") && last.includes("promocao de chopp") && last.includes("qual delas");
+  return last.includes("burger em dobro") && (last.includes("promocao de chopp") || last.includes("sobre o chopp")) && last.includes("qual delas");
 }
 
 function isPositivePromoFollowUp(text) {
