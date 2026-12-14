@@ -1356,43 +1356,113 @@
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
     {
-      "id": "chopp_caneca_pequena",
+      "id": "chopp_ashby",
       "categoria": "Chopps",
-      "nome": "Caneca Pequena (340ml)",
+      "nome": "Chopp Ashby",
       "aliases": [
-        "caneca pequena",
-        "chopp pequeno",
-        "chopp 340",
-        "chope 340"
+        "ashby",
+        "chopp ashby",
+        "chope ashby"
       ],
-      "descricao": "Chopp em caneca pequena de 340ml.",
-      "valor": "R$ 13,90",
+      "descricao": "Chopp Ashby em caneca.",
+      "valor": "R$ 9,90",
+      "variacoes": [
+        {
+          "nome": "Caneca 340 ml",
+          "valor": "R$ 9,90"
+        },
+        {
+          "nome": "Caneca 630 ml",
+          "valor": "R$ 16,90"
+        },
+        {
+          "nome": "Canecão 1,2 L",
+          "valor": "R$ 32,90"
+        }
+      ],
       "serve_pessoas": null
     },
     {
-      "id": "chopp_caneca_pequena_vinho",
+      "id": "chopp_brahma",
       "categoria": "Chopps",
-      "nome": "Caneca Pequena com Vinho (340ml)",
+      "nome": "Chopp Brahma",
       "aliases": [
-        "caneca vinho pequena",
-        "chopp com vinho 340",
-        "chope vinho 340"
+        "brahma",
+        "chopp brahma",
+        "chope brahma"
       ],
-      "descricao": "Chopp com vinho em caneca de 340ml.",
+      "descricao": "Chopp Brahma em caneca.",
+      "valor": "R$ 14,90",
+      "variacoes": [
+        {
+          "nome": "Caneca 340 ml",
+          "valor": "R$ 14,90"
+        },
+        {
+          "nome": "Caneca 630 ml",
+          "valor": "R$ 26,90"
+        },
+        {
+          "nome": "Canecão 1,2 L",
+          "valor": "R$ 51,90"
+        }
+      ],
+      "serve_pessoas": null
+    },
+    {
+      "id": "chopp_heineken",
+      "categoria": "Chopps",
+      "nome": "Chopp Heineken",
+      "aliases": [
+        "chopp heineken",
+        "chope heineken",
+        "heineken chopp"
+      ],
+      "descricao": "Chopp Heineken em caneca.",
+      "valor": "R$ 16,90",
+      "variacoes": [
+        {
+          "nome": "Caneca 340 ml",
+          "valor": "R$ 16,90"
+        },
+        {
+          "nome": "Caneca 630 ml",
+          "valor": "R$ 29,90"
+        },
+        {
+          "nome": "Canecão 1,2 L",
+          "valor": "R$ 55,90"
+        }
+      ],
+      "serve_pessoas": null
+    },
+    {
+      "id": "chopp_vinho",
+      "categoria": "Chopps",
+      "nome": "Chopp de Vinho",
+      "aliases": [
+        "chopp de vinho",
+        "chope de vinho",
+        "chopp com vinho",
+        "chope com vinho",
+        "chopp vinho"
+      ],
+      "descricao": "Chopp de vinho em caneca.",
       "valor": "R$ 15,90",
-      "serve_pessoas": null
-    },
-    {
-      "id": "chopp_caneca_grande_vinho",
-      "categoria": "Chopps",
-      "nome": "Caneca Grande com Vinho (630ml)",
-      "aliases": [
-        "caneca grande vinho",
-        "chopp com vinho 630",
-        "chope vinho 630"
+      "variacoes": [
+        {
+          "nome": "Caneca 340 ml",
+          "valor": "R$ 15,90"
+        },
+        {
+          "nome": "Caneca 630 ml",
+          "valor": "R$ 25,90"
+        },
+        {
+          "nome": "1,2 L",
+          "valor": "R$ 51,90"
+        }
       ],
-      "descricao": "Chopp com vinho em caneca de 630ml.",
-      "valor": "R$ 22,90",
       "serve_pessoas": null
     },
     {
@@ -1406,21 +1476,6 @@
       ],
       "descricao": "Chopp com groselha em caneca de 630ml.",
       "valor": "R$ 22,90",
-      "serve_pessoas": null
-    },
-    {
-      "id": "chopp_canecao",
-      "categoria": "Chopps",
-      "nome": "Canecão (1200ml)",
-      "aliases": [
-        "canecao",
-        "canecão",
-        "chopp 1200",
-        "chopp 1,2l",
-        "chope 1200"
-      ],
-      "descricao": "Canecão de chopp de 1200ml.",
-      "valor": "R$ 39,90",
       "serve_pessoas": null
     },
     {
