@@ -50,14 +50,18 @@ async function test(name, fn) {
 }
 
 const requiredPromoParts = [
-  "R$ 9,90", "R$ 3,99", "sábado", "domingo", "16h", "20h", "340 ml", "consultar disponibilidade no local"
+  "sem oferta de chopp", "novidades", "R$ 9,90", "340 ml", "porções", "pratos"
 ];
+const forbiddenPromoParts = ["R$ 3,99", "sábado", "domingo", "16h", "20h", "disponibilidade no local"];
 
 function assertPromo(payload) {
   assert.equal(payload.intent, "promocao_chopp", JSON.stringify(payload));
   const low = String(payload.reply || "").toLowerCase();
   for (const part of requiredPromoParts) {
     assert(low.includes(part.toLowerCase()), `faltou ${part}: ${payload.reply}`);
+  }
+  for (const part of forbiddenPromoParts) {
+    assert(!low.includes(part.toLowerCase()), `não deveria citar ${part}: ${payload.reply}`);
   }
   assert(low.includes("ashby"), payload.reply);
   assert(low.includes("brahma"), payload.reply);
@@ -72,10 +76,11 @@ await test("promoção genérica reúne todas as ofertas ativas", async () => {
   const p = await ask("tem promoção?");
   assert.equal(p.intent, "promocoes_ativas", JSON.stringify(p));
   const low = String(p.reply || "").toLowerCase();
-  for (const part of ["burger em dobro", "terça", "16h", "paga 1", "leva 2", "promoção de chopp", "r$ 9,90", "r$ 3,99", "sábado", "domingo", "20h"]) {
+  for (const part of ["burger em dobro", "terça", "16h", "paga 1", "leva 2", "sem oferta de chopp", "novidades", "r$ 9,90"]) {
     assert(low.includes(part), `faltou ${part}: ${p.reply}`);
   }
   assert(low.includes("burger ou chopp"), p.reply);
+  assert(!low.includes("r$ 3,99"), p.reply);
 });
 await test("happy hour retorna promoção de chopp", async () => assertPromo(await ask("happy hour?")));
 await test("chopp Brahma retorna promoção, não item inexistente", async () => {
@@ -122,7 +127,7 @@ await test("promoção de terça é individual e promoção genérica reúne tod
   const all = await ask("tem promoção?");
   assert.equal(all.intent, "promocoes_ativas", JSON.stringify(all));
   assert(all.reply.includes("Burger em Dobro"), all.reply);
-  assert(all.reply.includes("Promoção de Chopp"), all.reply);
+  assert(all.reply.includes("Sobre o chopp"), all.reply);
 });
 await test("paga 1 leva 2 reconhece burger em dobro", async () => {
   assertBurgerPromo(await ask("paga 1 leva 2 no burger?"));
@@ -187,7 +192,7 @@ await test("ofertas genéricas também reúnem todas as promoções", async () =
   const p = await ask("quais ofertas tem?");
   assert.equal(p.intent, "promocoes_ativas", JSON.stringify(p));
   assert(p.reply.includes("Burger em Dobro"), p.reply);
-  assert(p.reply.includes("Promoção de Chopp"), p.reply);
+  assert(p.reply.includes("Sobre o chopp"), p.reply);
 });
 
 await test("fondue doce continua removido da base ativa", async () => {
@@ -201,9 +206,10 @@ await test("catálogo preserva promoção e agora contém 141 itens e 17 categor
   const k = JSON.parse(await readFile(new URL("./data/knowledge.json", import.meta.url), "utf8"));
   assert.equal(k.catalogo.length, 141);
   assert.equal(k.categorias_cardapio.length, 17);
-  assert.equal(k.campanhas_ativas.promocao_chopp.preco_promocional, "R$ 3,99");
+  assert.equal(k.campanhas_ativas.promocao_chopp.oferta_ativa, false);
+  assert.equal(k.campanhas_ativas.promocao_chopp.preco_promocional, undefined);
   assert.equal(k.campanhas_ativas.promocao_chopp.preco_base_diario, "a partir de R$ 9,90");
-  assert.equal(k.campanhas_ativas.promocao_chopp.horario_promocional, "das 16h às 20h");
+  assert.equal(k.campanhas_ativas.promocao_chopp.horario_promocional, undefined);
 });
 await test("guardrail da promoção rejeita dia/horário inventado pela IA", async () => {
   process.env.OPENAI_API_KEY = "test-key";
