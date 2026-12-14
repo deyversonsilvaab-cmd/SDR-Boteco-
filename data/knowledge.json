@@ -128,7 +128,7 @@
         "amendoim com sal"
       ],
       "descricao": "100g de amendoim com sal.",
-      "valor": "R$ 13,50",
+      "valor": "R$ 15,90",
       "serve_pessoas": null
     },
     {
@@ -201,7 +201,7 @@
         "contrafile tira gosto"
       ],
       "descricao": "160g de contrafilé, cebola, torrada com muçarela, molho de alho e limão.",
-      "valor": "R$ 34,90",
+      "valor": "R$ 44,90",
       "serve_pessoas": null
     },
     {
@@ -214,7 +214,7 @@
         "file mignon tira gosto"
       ],
       "descricao": "160g de filé mignon, catupiry, torrada com muçarela, molho de alho e limão.",
-      "valor": "R$ 54,90",
+      "valor": "R$ 74,90",
       "serve_pessoas": null
     },
     {
@@ -239,7 +239,7 @@
         "isca de peixe tira gosto"
       ],
       "descricao": "150g de isca de tilápia, torrada com muçarela, molho de alho e limão.",
-      "valor": "R$ 33,90",
+      "valor": "R$ 53,90",
       "serve_pessoas": null
     },
     {
@@ -252,7 +252,7 @@
         "picanha tira gosto"
       ],
       "descricao": "150g de tiras de picanha, torrada com muçarela, molho de alho e limão.",
-      "valor": "R$ 53,40",
+      "valor": "R$ 76,90",
       "serve_pessoas": null
     },
     {
@@ -314,7 +314,7 @@
         "combo de boteco"
       ],
       "descricao": "12 quibes fritos, 400g de mandioca frita, 360g de contrafilé, 430g de isca de tilápia, molho rosé, molho de alho e limão. Serve até 5 pessoas.",
-      "valor": "R$ 187,90",
+      "valor": "R$ 236,90",
       "serve_pessoas": 5
     },
     {
@@ -338,7 +338,7 @@
         "porcao costelinha"
       ],
       "descricao": "900g de costelinha, molho barbecue, fritas, farofa, molho de alho e vinagre. Serve até 3 pessoas.",
-      "valor": "R$ 109,90",
+      "valor": "R$ 134,90",
       "serve_pessoas": 3
     },
     {
@@ -350,7 +350,7 @@
         "porcao especial"
       ],
       "descricao": "360g de contrafilé, 400g de calabresa, 430g de isca de frango, 300g de batata frita, cebola, molho rosé, molho de alho e limão. Serve até 5 pessoas.",
-      "valor": "R$ 163,90",
+      "valor": "R$ 175,90",
       "serve_pessoas": 5
     },
     {
@@ -411,7 +411,7 @@
         "isca tilapia meia"
       ],
       "descricao": "400g de isca de peixe, molho de alho e limão.",
-      "valor": "R$ 64,90",
+      "valor": "R$ 79,90",
       "serve_pessoas": null
     },
     {
@@ -424,7 +424,7 @@
         "isca tilapia inteira"
       ],
       "descricao": "790g de isca de peixe, molho de alho e limão.",
-      "valor": "R$ 125,90",
+      "valor": "R$ 154,90",
       "serve_pessoas": null
     },
     {
@@ -485,7 +485,7 @@
         "aperitivo picanha"
       ],
       "descricao": "470g de picadinho de picanha, torradas com muçarela, molho de alho, vinagrete e farofa. Serve até 3 pessoas.",
-      "valor": "R$ 162,50",
+      "valor": "R$ 169,90",
       "serve_pessoas": 3
     },
     {
@@ -503,7 +503,7 @@
         "porcao de quibe"
       ],
       "descricao": "12 unidades de quibe frito, molho de alho e limão.",
-      "valor": "R$ 40,90",
+      "valor": "R$ 49,90",
       "serve_pessoas": null
     },
     {
@@ -516,7 +516,7 @@
         "meia tabua frios"
       ],
       "descricao": "Azeitona verde e preta, muçarela, ovo de codorna, palmito, presunto, provolone, lombo, salame e limão.",
-      "valor": "R$ 59,90",
+      "valor": "R$ 71,90",
       "serve_pessoas": null
     },
     {
@@ -541,7 +541,7 @@
         "trio do boteco"
       ],
       "descricao": "400g de torresmo frito, 400g de mandioca frita, 400g de carne seca, molho rosé, molho de alho e limão. Serve até 3 pessoas.",
-      "valor": "R$ 119,90",
+      "valor": "R$ 139,90",
       "serve_pessoas": 3
     },
     {
@@ -554,7 +554,7 @@
         "infantil contrafile"
       ],
       "descricao": "80g de contrafilé, fritas, arroz, feijão e farofa.",
-      "valor": "R$ 22,90",
+      "valor": "R$ 23,90",
       "serve_pessoas": null
     },
     {
@@ -584,7 +584,7 @@
         "lanche salada"
       ],
       "descricao": "Pão brioche, molho especial, hambúrguer 160g, queijo cheddar, alface, tomate e cebola roxa.",
-      "valor": "R$ 29,90",
+      "valor": "R$ 32,90",
       "serve_pessoas": null,
       "nome_no_cardapio": "BURGUERS ALADA"
     },
@@ -601,7 +601,7 @@
         "lanche bacon"
       ],
       "descricao": "Pão brioche, molho especial, hambúrguer 160g, queijo cheddar, bacon, alface e tomate.",
-      "valor": "R$ 33,90",
+      "valor": "R$ 36,90",
       "serve_pessoas": null
     },
     {
@@ -616,7 +616,7 @@
         "lanche duplo bacon"
       ],
       "descricao": "Pão brioche, molho especial, 2 hambúrgueres de 160g, queijo cheddar, bacon, alface e tomate.",
-      "valor": "R$ 39,90",
+      "valor": "R$ 54,90",
       "serve_pessoas": null
     },
     {
@@ -627,7 +627,7 @@
         "brownie"
       ],
       "descricao": "Cereja e sorvete ninho.",
-      "valor": "R$ 22,90",
+      "valor": "R$ 29,90",
       "serve_pessoas": null
     },
     {
@@ -641,7 +641,7 @@
         "petit gato"
       ],
       "descricao": "Cereja e sorvete ninho.",
-      "valor": "R$ 25,90",
+      "valor": "R$ 28,90",
       "serve_pessoas": null
     },
     {
@@ -667,7 +667,7 @@
         "contrafile a parmegiana grande"
       ],
       "descricao": "420g de contrafilé, molho de tomate, muçarela, fritas, arroz, feijão, salada, farofa, molho de alho e vinagrete.",
-      "valor": "R$ 120,99",
+      "valor": "R$ 129,90",
       "serve_pessoas": null
     },
     {
@@ -679,7 +679,7 @@
         "contrafile com catupiry"
       ],
       "descricao": "360g de contrafilé, catupiry, muçarela, fritas, arroz, feijão, salada, farofa, molho de alho e vinagrete.",
-      "valor": "R$ 123,90",
+      "valor": "R$ 134,90",
       "serve_pessoas": null
     },
     {
@@ -691,7 +691,7 @@
         "contrafile boteco"
       ],
       "descricao": "360g de contrafilé, fritas, arroz, feijão, salada, farofa, molho de alho e vinagrete.",
-      "valor": "R$ 107,90",
+      "valor": "R$ 115,90",
       "serve_pessoas": null
     },
     {
@@ -703,7 +703,7 @@
         "costelinha barbecue a la carte"
       ],
       "descricao": "900g de costelinha de porco, molho barbecue, fritas, arroz, feijão, salada, farofa, molho de alho e vinagrete.",
-      "valor": "R$ 119,90",
+      "valor": "R$ 149,90",
       "serve_pessoas": null
     },
     {
@@ -727,7 +727,7 @@
         "mignon catupiry a la carte"
       ],
       "descricao": "420g de filé mignon, catupiry, muçarela, fritas, arroz, feijão, salada, farofa, molho de alho e vinagrete.",
-      "valor": "R$ 191,99",
+      "valor": "R$ 229,90",
       "serve_pessoas": null
     },
     {
@@ -751,7 +751,7 @@
         "file tilapia legumes"
       ],
       "descricao": "420g de tilápia, legumes, fritas, arroz, feijão, salada, farofa, molho de alho e vinagrete.",
-      "valor": "R$ 110,90",
+      "valor": "R$ 139,90",
       "serve_pessoas": null
     },
     {
@@ -763,7 +763,7 @@
         "picanha boteco"
       ],
       "descricao": "360g de picanha fatiada, fritas, arroz, feijão, salada, farofa, molho de alho e vinagrete.",
-      "valor": "R$ 160,90",
+      "valor": "R$ 179,90",
       "serve_pessoas": null
     },
     {
@@ -775,7 +775,7 @@
         "picanha com catupiry"
       ],
       "descricao": "360g de picanha fatiada, catupiry, muçarela, alho, fritas, arroz, feijão, salada, farofa, molho de alho e vinagrete.",
-      "valor": "R$ 179,90",
+      "valor": "R$ 196,90",
       "serve_pessoas": null
     },
     {
@@ -799,7 +799,7 @@
         "picanha estancia prato"
       ],
       "descricao": "Picanha Estância 92, feijão, arroz biro-biro, salada especial com azeitona e palmito, batata rústica, alho e vinagrete.",
-      "valor": "R$ 209,00",
+      "valor": "R$ 244,90",
       "serve_pessoas": null
     },
     {
@@ -1122,7 +1122,7 @@
         "executivo cavalo"
       ],
       "descricao": "150g de contrafilé, ovo, fritas, arroz, feijão, salada e farofa.",
-      "valor": "R$ 35,90",
+      "valor": "R$ 36,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1135,7 +1135,7 @@
         "executivo parmegiana contrafile"
       ],
       "descricao": "150g de contrafilé, molho de tomate, muçarela, fritas, arroz, salada e farofa.",
-      "valor": "R$ 51,90",
+      "valor": "R$ 53,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1148,7 +1148,7 @@
         "executivo contrafile acebolado"
       ],
       "descricao": "150g de contrafilé, cebola, fritas, arroz, feijão, salada e farofa.",
-      "valor": "R$ 35,90",
+      "valor": "R$ 45,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1161,7 +1161,7 @@
         "picadinho catupiry"
       ],
       "descricao": "150g de contrafilé, catupiry, muçarela, fritas, arroz, feijão, salada e farofa.",
-      "valor": "R$ 47,90",
+      "valor": "R$ 54,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1271,7 +1271,7 @@
         "file tilapia milanesa"
       ],
       "descricao": "170g de tilápia, fritas, arroz, feijão, salada e farofa.",
-      "valor": "R$ 42,90",
+      "valor": "R$ 46,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1284,7 +1284,7 @@
         "file tilapia parmegiana"
       ],
       "descricao": "170g de tilápia, molho de tomate, muçarela, fritas, arroz, salada e farofa.",
-      "valor": "R$ 48,90",
+      "valor": "R$ 55,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1298,7 +1298,7 @@
         "file tilapia grelhado"
       ],
       "descricao": "170g de tilápia, fritas, arroz, feijão, salada e farofa.",
-      "valor": "R$ 42,90",
+      "valor": "R$ 47,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1311,7 +1311,7 @@
         "file mignon parmegiana executivo"
       ],
       "descricao": "190g de filé mignon, molho de tomate, muçarela, fritas, arroz, salada e farofa.",
-      "valor": "R$ 75,90",
+      "valor": "R$ 89,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1324,7 +1324,7 @@
         "file mignon catupiry executivo"
       ],
       "descricao": "180g de filé mignon, catupiry, muçarela, fritas, arroz, feijão, salada e farofa.",
-      "valor": "R$ 72,90",
+      "valor": "R$ 89,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1351,7 +1351,7 @@
         "executivo picanha"
       ],
       "descricao": "160g de picanha fatiada, fritas, arroz, feijão, salada e farofa.",
-      "valor": "R$ 62,90",
+      "valor": "R$ 69,90",
       "serve_pessoas": null,
       "disponibilidade": "Executivos conforme disponibilidade do cardápio atual."
     },
@@ -1368,16 +1368,16 @@
       "valor": "R$ 9,90",
       "variacoes": [
         {
-          "nome": "Caneca 340 ml",
+          "nome": "Caneca pequena",
           "valor": "R$ 9,90"
         },
         {
-          "nome": "Caneca 630 ml",
-          "valor": "R$ 16,90"
+          "nome": "Caneca grande",
+          "valor": "R$ 18,90"
         },
         {
-          "nome": "Canecão 1,2 L",
-          "valor": "R$ 32,90"
+          "nome": "Canecão",
+          "valor": "R$ 34,90"
         }
       ],
       "serve_pessoas": null
@@ -1392,19 +1392,19 @@
         "chope brahma"
       ],
       "descricao": "Chopp Brahma em caneca.",
-      "valor": "R$ 14,90",
+      "valor": "R$ 16,90",
       "variacoes": [
         {
-          "nome": "Caneca 340 ml",
-          "valor": "R$ 14,90"
+          "nome": "Caneca pequena",
+          "valor": "R$ 16,90"
         },
         {
-          "nome": "Caneca 630 ml",
-          "valor": "R$ 26,90"
+          "nome": "Caneca grande",
+          "valor": "R$ 32,90"
         },
         {
-          "nome": "Canecão 1,2 L",
-          "valor": "R$ 51,90"
+          "nome": "Canecão",
+          "valor": "R$ 64,90"
         }
       ],
       "serve_pessoas": null
@@ -1419,19 +1419,19 @@
         "heineken chopp"
       ],
       "descricao": "Chopp Heineken em caneca.",
-      "valor": "R$ 16,90",
+      "valor": "R$ 17,90",
       "variacoes": [
         {
-          "nome": "Caneca 340 ml",
-          "valor": "R$ 16,90"
+          "nome": "Caneca pequena",
+          "valor": "R$ 17,90"
         },
         {
-          "nome": "Caneca 630 ml",
-          "valor": "R$ 29,90"
+          "nome": "Caneca grande",
+          "valor": "R$ 33,90"
         },
         {
-          "nome": "Canecão 1,2 L",
-          "valor": "R$ 55,90"
+          "nome": "Canecão",
+          "valor": "R$ 58,90"
         }
       ],
       "serve_pessoas": null
@@ -1448,19 +1448,19 @@
         "chopp vinho"
       ],
       "descricao": "Chopp de vinho em caneca.",
-      "valor": "R$ 15,90",
+      "valor": "R$ 18,90",
       "variacoes": [
         {
-          "nome": "Caneca 340 ml",
-          "valor": "R$ 15,90"
+          "nome": "Caneca pequena",
+          "valor": "R$ 18,90"
         },
         {
-          "nome": "Caneca 630 ml",
-          "valor": "R$ 25,90"
+          "nome": "Caneca grande",
+          "valor": "R$ 32,90"
         },
         {
-          "nome": "1,2 L",
-          "valor": "R$ 51,90"
+          "nome": "Canecão",
+          "valor": "R$ 65,90"
         }
       ],
       "serve_pessoas": null
@@ -1576,7 +1576,7 @@
         "licor43"
       ],
       "descricao": "Dose de 50ml.",
-      "valor": "R$ 22,00",
+      "valor": "R$ 22,90",
       "serve_pessoas": null
     },
     {
@@ -1711,7 +1711,7 @@
         "maracuja suco"
       ],
       "descricao": "Suco natural feito na hora.",
-      "valor": "R$ 16,50",
+      "valor": "R$ 29,90",
       "serve_pessoas": null
     },
     {
@@ -1749,7 +1749,7 @@
         "suco misto"
       ],
       "descricao": "Opções de frutas: abacaxi, laranja, limão, maracujá e morango.",
-      "valor": "R$ 15,90",
+      "valor": "R$ 26,90",
       "serve_pessoas": null
     },
     {
@@ -1787,7 +1787,7 @@
         "tonica"
       ],
       "descricao": "",
-      "valor": "R$ 7,50",
+      "valor": "R$ 8,90",
       "serve_pessoas": null
     },
     {
@@ -2095,8 +2095,8 @@
     "fallback": "Quero te passar a informação certa. Posso procurar pelo nome do item, mesmo com erro de digitação, ou pela categoria. Cardápio digital atualizado: https://botequimpatiolimeira.saipos.com/home?utm_id=97757_v0_s00_e0_tv0. Se ainda precisar confirmar algo com a equipe: https://wa.me/5519997858351",
     "vaga": "Para oportunidades de trabalho no Sr. Boteco, envie seu currículo diretamente para o RH do restaurante pelo WhatsApp:\n\n📲 https://wa.me/5517996022567\n\nEla fará a análise do seu perfil e entrará em contato caso surja uma oportunidade compatível com sua experiência.\n\nAgradecemos o seu interesse em fazer parte da equipe do Sr. Boteco!",
     "handoff_humano": "Vou chamar alguém da equipe pra continuar seu atendimento por aqui.",
-    "promocao_chopp": "Opa! Nossa oferta de chopp encerrou, mas em breve voltamos com novidade, fica de olho! 🍻\n\nEnquanto isso, estas são as opções mais em conta pra brindar com a gente:\n• Ashby 340 ml — R$ 9,90\n• Brahma 340 ml — R$ 14,90\n• Chopp de vinho 340 ml — R$ 15,90\n• Ashby 630 ml — R$ 16,90\n\nBora aproveitar pra conhecer também nossas porções e pratos!",
-      "chopp_opcoes": "Temos sim! Chopp bem gelado pra você escolher 🍻\n\nAshby\n340 ml — R$ 9,90\n630 ml — R$ 16,90\nCanecão 1,2 L — R$ 32,90\n\nBrahma\n340 ml — R$ 14,90\n630 ml — R$ 26,90\nCanecão 1,2 L — R$ 51,90\n\nHeineken\n340 ml — R$ 16,90\n630 ml — R$ 29,90\nCanecão 1,2 L — R$ 55,90\n\nChopp de vinho\n340 ml — R$ 15,90\n630 ml — R$ 25,90\n1,2 L — R$ 51,90\n\nPra acompanhar, tem porções e pratos que combinam demais. Bora brindar com a gente!",
+    "promocao_chopp": "Opa! Nossa oferta de chopp encerrou, mas em breve voltamos com novidade, fica de olho! 🍻\n\nEnquanto isso, estas são as opções mais em conta pra brindar com a gente:\n• Ashby caneca pequena — R$ 9,90\n• Ashby caneca pequena com groselha — R$ 15,90\n• Brahma caneca pequena — R$ 16,90\n• Heineken caneca pequena — R$ 17,90\n\nBora aproveitar pra conhecer também nossas porções e pratos!",
+      "chopp_opcoes": "Temos sim! Chopp bem gelado pra você escolher 🍻\n\nAshby\nCaneca pequena — R$ 9,90\nCaneca grande — R$ 18,90\nCanecão — R$ 34,90\n\nBrahma\nCaneca pequena — R$ 16,90\nCaneca grande — R$ 32,90\nCanecão — R$ 64,90\n\nHeineken\nCaneca pequena — R$ 17,90\nCaneca grande — R$ 33,90\nCanecão — R$ 58,90\n\nChopp de vinho\nCaneca pequena — R$ 18,90\nCaneca grande — R$ 32,90\nCanecão — R$ 65,90\n\nPra acompanhar, tem porções e pratos que combinam demais. Bora brindar com a gente!",
     "promocao_burger": "Toda terça-feira, a partir das 16h, tem Burger em Dobro: você paga 1 e leva 2 do mesmo burger.\nA oferta vale para os burgers cadastrados no cardápio.",
     "convite_promocao_burger": "Já conhece nossa promoção de terça-feira? Se quiser, me responde ‘sim’ que eu te explico como funciona."
   },
