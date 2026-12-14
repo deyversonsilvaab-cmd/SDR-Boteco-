@@ -75,7 +75,7 @@ await test("Comentário kibe usa aproximação e responde preço sem CTA forçad
   const reply = String(payload?.reply || "");
   assert(payload?.intent === "item_cardapio", payload?.intent);
   assert(reply.includes("Quibe Frito"), reply);
-  assert(reply.includes("R$ 40,90"), reply);
+  assert(reply.includes("R$ 49,90"), reply);
   assert(noSalesLinks(payload), reply);
   assert(payload?.next_action === "responder", payload?.next_action);
 });
@@ -84,7 +84,7 @@ await test("Comentário lanche lista Burgers e valores sem checkout automático"
   const { payload } = await call({ first_name:"Bruno", comment_text:"Qual o valor do lanche?" });
   const reply = String(payload?.reply || "");
   assert(payload?.intent === "categoria_cardapio", payload?.intent);
-  for (const value of ["R$ 29,90", "R$ 33,90", "R$ 39,90"]) assert(reply.includes(value), reply);
+  for (const value of ["R$ 32,90", "R$ 36,90", "R$ 54,90"]) assert(reply.includes(value), reply);
   assert(reply.includes("Burguer"), reply);
   assert(noSalesLinks(payload), reply);
   assert(payload?.next_action === "responder", payload?.next_action);
@@ -120,7 +120,7 @@ await test("Texto em custom_fields.comment_text é reconhecido", async () => {
 await test("Campo comment_text tem prioridade sobre message genérico", async () => {
   const { payload } = await call({ first_name:"Bruno", message:"mensagem", comment_text:"Qual o valor do quibe?" });
   assert(payload?.intent === "item_cardapio", payload?.intent);
-  assert(String(payload?.reply).includes("R$ 40,90"), payload?.reply);
+  assert(String(payload?.reply).includes("R$ 49,90"), payload?.reply);
 });
 
 await test("Comentário desconhecido abre conversa sem despejar links", async () => {
