@@ -50,10 +50,10 @@ async function test(name, fn) {
 }
 
 const requiredPromoParts = [
-  "ashby", "brahma", "heineken", "r$ 9,90", "r$ 16,90", "r$ 14,90", "r$ 55,90", "porções", "pratos"
+  "ashby", "brahma", "heineken", "r$ 9,90", "r$ 18,90", "r$ 16,90", "r$ 58,90", "porções", "pratos"
 ];
 const forbiddenPromoParts = ["r$ 3,99", "encerrou", "sábado", "domingo", "20h", "disponibilidade no local"];
-const requiredOfferParts = ["encerrou", "novidade", "r$ 9,90", "r$ 14,90", "r$ 15,90", "r$ 16,90", "porções", "pratos"];
+const requiredOfferParts = ["encerrou", "novidade", "r$ 9,90", "r$ 15,90", "r$ 16,90", "r$ 17,90", "porções", "pratos"];
 const forbiddenOfferParts = ["r$ 3,99", "sábado", "domingo", "20h", "disponibilidade no local", "ativa agora"];
 
 // Pergunta de chopp em geral: opções completas em blocos.
@@ -71,7 +71,6 @@ function assertOffer(payload) {
   const low = String(payload.reply || "").toLowerCase();
   for (const part of requiredOfferParts) assert(low.includes(part), `faltou ${part}: ${payload.reply}`);
   for (const part of forbiddenOfferParts) assert(!low.includes(part), `não deveria citar ${part}: ${payload.reply}`);
-  assert(!low.includes("heineken"), payload.reply);
 }
 
 await test("tem chopp retorna promoção oficial", async () => assertPromo(await ask("tem chopp?")));
@@ -111,11 +110,11 @@ function assertBurgerPromo(payload) {
   assert(low.includes("leva 2") || low.includes("leve 2"), payload.reply);
   assert(low.includes("mesmo burger") || low.includes("mesmo lanche"), payload.reply);
   assert(low.includes("burguer salada"), payload.reply);
-  assert(low.includes("r$ 29,90"), payload.reply);
+  assert(low.includes("r$ 32,90"), payload.reply);
   assert(low.includes("burguer bacon"), payload.reply);
-  assert(low.includes("r$ 33,90"), payload.reply);
+  assert(low.includes("r$ 36,90"), payload.reply);
   assert(low.includes("burguer duplo bacon"), payload.reply);
-  assert(low.includes("r$ 39,90"), payload.reply);
+  assert(low.includes("r$ 54,90"), payload.reply);
   assert(!low.includes("21h"), payload.reply);
   assert(!payload.reply.includes("R$ 3,99"), payload.reply);
 }
@@ -144,7 +143,7 @@ await test("WhatsApp recebe promoção de burger sem handoff", async () => {
 await test("burger normal mostra preço e apenas convida para conhecer a promoção", async () => {
   const p = await ask("qual o valor do burguer bacon?");
   assert.equal(p.intent, "item_cardapio", JSON.stringify(p));
-  assert(p.reply.includes("R$ 33,90"), p.reply);
+  assert(p.reply.includes("R$ 36,90"), p.reply);
   const low = p.reply.toLowerCase();
   assert(low.includes("promoção de terça-feira") || low.includes("promocao de terca-feira"), p.reply);
   assert(low.includes("me responde") || low.includes("te explico"), p.reply);
@@ -155,7 +154,7 @@ await test("burger normal mostra preço e apenas convida para conhecer a promoç
 await test("lanche lista preços normais e convida para a promoção sem explicar antes da resposta", async () => {
   const p = await ask("lanche?");
   assert.equal(p.intent, "categoria_cardapio", JSON.stringify(p));
-  for (const value of ["R$ 29,90", "R$ 33,90", "R$ 39,90"]) assert(p.reply.includes(value), p.reply);
+  for (const value of ["R$ 32,90", "R$ 36,90", "R$ 54,90"]) assert(p.reply.includes(value), p.reply);
   const low = p.reply.toLowerCase();
   assert(low.includes("promoção de terça-feira") || low.includes("promocao de terca-feira"), p.reply);
   assert(!low.includes("paga 1"), p.reply);
