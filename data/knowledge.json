@@ -969,7 +969,7 @@
       "id": "almoco_bisteca",
       "nome": "Bisteca",
       "categoria": "Pratos do Dia (Almoço)",
-      "valor": "R$ 19,90",
+      "valor": "R$ 24,90",
       "descricao": "Bisteca suína, fritas ou purê, arroz, feijão, salada e farofa.",
       "aliases": [
         "bisteca suina",
@@ -985,7 +985,7 @@
       "id": "almoco_bife_acebolado",
       "nome": "Bife Acebolado",
       "categoria": "Pratos do Dia (Almoço)",
-      "valor": "R$ 27,90",
+      "valor": "R$ 31,90",
       "descricao": "Bife bovino acebolado, fritas ou purê, arroz, feijão, salada e farofa.",
       "aliases": [
         "bife acebolado",
@@ -1001,7 +1001,7 @@
       "id": "almoco_estrogonofe_frango",
       "nome": "Strogonoff de Frango",
       "categoria": "Pratos do Dia (Almoço)",
-      "valor": "R$ 21,90",
+      "valor": "R$ 23,90",
       "descricao": "250g de strogonoff de frango, batata palha, arroz e farofa. Não acompanha salada.",
       "aliases": [
         "strogonoff de frango",
@@ -1038,7 +1038,7 @@
       "id": "almoco_file_frango_parmegiana",
       "nome": "Filé de Frango à Parmegiana",
       "categoria": "Pratos do Dia (Almoço)",
-      "valor": "R$ 26,90",
+      "valor": "R$ 29,90",
       "descricao": "150g de frango, molho de tomate, muçarela, fritas, arroz e farofa. Não acompanha salada.",
       "aliases": [
         "file de frango a parmegiana",
@@ -1087,7 +1087,7 @@
       "id": "almoco_prato_fitness_frango",
       "nome": "Prato Fitness Frango",
       "categoria": "Pratos do Dia (Almoço)",
-      "valor": "R$ 19,90",
+      "valor": "R$ 23,90",
       "descricao": "Filé de frango grelhado, legumes, purê de batata e salada.",
       "aliases": [
         "prato fitness",
