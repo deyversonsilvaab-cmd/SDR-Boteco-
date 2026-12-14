@@ -453,12 +453,18 @@ function isGenericPromotionQuery(text, knowledge) {
   return true;
 }
 
-function choppPromotionFacts(knowledge) {
-  const base = knowledge?.respostas_base?.promocao_chopp;
-  if (base) return base;
-  const campaign = knowledge?.campanhas_ativas?.promocao_chopp || {};
-  const daily = campaign?.preco_base_diario || "a partir de R$ 9,90";
-  return `No momento estamos sem oferta de chopp, mas fica de olho que em breve voltamos com novidades! 🍻\n\nEnquanto isso, o chopp gelado tá te esperando aqui no Boteco, ${daily} a caneca de 340 ml. Bora brindar com a gente e conhecer nossas porções e pratos!`;
+function isChoppOfferQuery(text) {
+  return includesAny(normalizeText(text), ["promocao", "promo", "oferta", "ofertas", "happy hour", "happyhour", "desconto", "barato", "mais em conta"]);
+}
+
+// Pergunta de oferta/promoção → oferta encerrada + opções mais em conta.
+// Pergunta de chopp em geral (quais tem, valor) → opções completas em blocos.
+function choppPromotionFacts(knowledge, text = "", forceOffer = false) {
+  const base = knowledge?.respostas_base || {};
+  const offer = forceOffer || isChoppOfferQuery(text);
+  if (offer && base.promocao_chopp) return base.promocao_chopp;
+  if (!offer && base.chopp_opcoes) return base.chopp_opcoes;
+  return "Nossa oferta de chopp encerrou, mas em breve voltamos com novidade! Enquanto isso, o chopp segue a partir de R$ 9,90. Bora brindar com a gente e conhecer nossas porções e pratos!";
 }
 
 function allPromotionsFacts(knowledge) {
@@ -471,7 +477,7 @@ function allPromotionsFacts(knowledge) {
   lines.push("");
 
   lines.push("🍺 Sobre o chopp");
-  lines.push(`No momento estamos sem oferta de chopp, mas em breve voltamos com novidades. Enquanto isso, o chopp gelado segue ${chopp?.preco_base_diario || "a partir de R$ 9,90"}, pra brindar com a gente.`);
+  lines.push(`Nossa oferta de chopp encerrou, mas em breve voltamos com novidade. Enquanto isso, o chopp gelado segue ${chopp?.preco_base_diario || "a partir de R$ 9,90"}, pra brindar com a gente.`);
   lines.push("");
   lines.push("Se quiser, me fala qual delas você quer conhecer melhor: burger ou chopp.");
   return lines.join("\n");
@@ -1799,7 +1805,7 @@ function resolveIntent(message, knowledge, context = {}) {
       return makeResolution({ facts: burgerPromotionFacts(knowledge, links), intent: "promocao_burger", topic: "burger", needs_human: false, lead_temperature: "quente", next_action: "abrir_cardapio" });
     }
     if (includesAny(text, ["chopp", "chope", "ashby", "brahma", "happy hour"])) {
-      return makeResolution({ facts: choppPromotionFacts(knowledge), intent: "promocao_chopp", topic: "chopp", needs_human: false, lead_temperature: "quente", next_action: "responder" });
+      return makeResolution({ facts: choppPromotionFacts(knowledge, text, true), intent: "promocao_chopp", topic: "chopp", needs_human: false, lead_temperature: "quente", next_action: "responder" });
     }
     if (isPositivePromoFollowUp(text)) {
       return makeResolution({
@@ -1826,7 +1832,7 @@ function resolveIntent(message, knowledge, context = {}) {
 
   if (isChoppPromotionQuery(text, knowledge)) {
     return makeResolution({
-      facts: choppPromotionFacts(knowledge),
+      facts: choppPromotionFacts(knowledge, text),
       intent: "promocao_chopp",
       topic: "chopp",
       needs_human: false,
