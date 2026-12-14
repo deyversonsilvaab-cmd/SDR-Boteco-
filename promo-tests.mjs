@@ -50,24 +50,28 @@ async function test(name, fn) {
 }
 
 const requiredPromoParts = [
-  "sem oferta de chopp", "novidades", "R$ 9,90", "340 ml", "porções", "pratos"
+  "ashby", "brahma", "heineken", "r$ 9,90", "r$ 16,90", "r$ 14,90", "r$ 55,90", "porções", "pratos"
 ];
-const forbiddenPromoParts = ["R$ 3,99", "sábado", "domingo", "16h", "20h", "disponibilidade no local"];
+const forbiddenPromoParts = ["r$ 3,99", "encerrou", "sábado", "domingo", "20h", "disponibilidade no local"];
+const requiredOfferParts = ["encerrou", "novidade", "r$ 9,90", "r$ 14,90", "r$ 15,90", "r$ 16,90", "porções", "pratos"];
+const forbiddenOfferParts = ["r$ 3,99", "sábado", "domingo", "20h", "disponibilidade no local", "ativa agora"];
 
+// Pergunta de chopp em geral: opções completas em blocos.
 function assertPromo(payload) {
   assert.equal(payload.intent, "promocao_chopp", JSON.stringify(payload));
   const low = String(payload.reply || "").toLowerCase();
-  for (const part of requiredPromoParts) {
-    assert(low.includes(part.toLowerCase()), `faltou ${part}: ${payload.reply}`);
-  }
-  for (const part of forbiddenPromoParts) {
-    assert(!low.includes(part.toLowerCase()), `não deveria citar ${part}: ${payload.reply}`);
-  }
-  assert(low.includes("ashby"), payload.reply);
-  assert(low.includes("brahma"), payload.reply);
-  assert(!low.includes("ativa agora"), payload.reply);
-  assert(!low.includes("disponível agora"), payload.reply);
-  assert(!low.includes("disponivel agora"), payload.reply);
+  for (const part of requiredPromoParts) assert(low.includes(part), `faltou ${part}: ${payload.reply}`);
+  for (const part of forbiddenPromoParts) assert(!low.includes(part), `não deveria citar ${part}: ${payload.reply}`);
+  assert(payload.reply.includes("\n\n"), "resposta deve vir em blocos: " + payload.reply);
+}
+
+// Pergunta de oferta/promoção/happy hour: oferta encerrada + opções mais em conta.
+function assertOffer(payload) {
+  assert.equal(payload.intent, "promocao_chopp", JSON.stringify(payload));
+  const low = String(payload.reply || "").toLowerCase();
+  for (const part of requiredOfferParts) assert(low.includes(part), `faltou ${part}: ${payload.reply}`);
+  for (const part of forbiddenOfferParts) assert(!low.includes(part), `não deveria citar ${part}: ${payload.reply}`);
+  assert(!low.includes("heineken"), payload.reply);
 }
 
 await test("tem chopp retorna promoção oficial", async () => assertPromo(await ask("tem chopp?")));
@@ -76,13 +80,13 @@ await test("promoção genérica reúne todas as ofertas ativas", async () => {
   const p = await ask("tem promoção?");
   assert.equal(p.intent, "promocoes_ativas", JSON.stringify(p));
   const low = String(p.reply || "").toLowerCase();
-  for (const part of ["burger em dobro", "terça", "16h", "paga 1", "leva 2", "sem oferta de chopp", "novidades", "r$ 9,90"]) {
+  for (const part of ["burger em dobro", "terça", "16h", "paga 1", "leva 2", "encerrou", "novidade", "r$ 9,90"]) {
     assert(low.includes(part), `faltou ${part}: ${p.reply}`);
   }
   assert(low.includes("burger ou chopp"), p.reply);
   assert(!low.includes("r$ 3,99"), p.reply);
 });
-await test("happy hour retorna promoção de chopp", async () => assertPromo(await ask("happy hour?")));
+await test("happy hour retorna oferta encerrada + opções em conta", async () => assertOffer(await ask("happy hour?")));
 await test("chopp Brahma retorna promoção, não item inexistente", async () => {
   const p = await ask("chopp brahma");
   assertPromo(p);
@@ -185,7 +189,7 @@ await test("após lista unificada o cliente escolhe burger ou chopp em uma palav
   const burger = await ask("burger", "instagram", { last_intent: first.intent, last_topic: first.topic, last_bot_reply: first.reply });
   assertBurgerPromo(burger);
   const chopp = await ask("chopp", "instagram", { last_intent: first.intent, last_topic: first.topic, last_bot_reply: first.reply });
-  assertPromo(chopp);
+  assertOffer(chopp);
 });
 
 await test("ofertas genéricas também reúnem todas as promoções", async () => {
@@ -223,7 +227,7 @@ await test("guardrail da promoção rejeita dia/horário inventado pela IA", asy
   });
   try {
     const p = await ask("qual a promoção de chopp?");
-    assertPromo(p);
+    assertOffer(p);
     const low = p.reply.toLowerCase();
     assert(!low.includes("sexta"), p.reply);
     assert(!low.includes("14h"), p.reply);
